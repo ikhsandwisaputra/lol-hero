@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero of The Season</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles untuk font yang lebih menarik jika diperlukan */
+        @import url('https://fonts.googleapis.com/css2?family=Teko:wght@500;700&family=Roboto:wght@400;700&display=swap');
+
+        body {
+            background-color: #111827; /* bg-gray-900 */
+        }
+        
+        .font-teko {
+            font-family: 'Teko', sans-serif;
+        }
+
+        .hero-card {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .hero-card.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+    <section class="container mx-auto px-4 py-16">
+        <div class="text-center mb-12">
+            <h2 class="text-5xl md:text-7xl font-teko font-bold uppercase tracking-wider">
+                Hero <span class="text-cyan-400">of The Season</span>
+            </h2>
+            <p class="text-gray-400 mt-2 text-sm uppercase">RPL 2021 Winter Selections</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 md:gap-8">
+
+            <div class="hero-card bg-gray-800/50 backdrop-blur-sm rounded-lg overflow-hidden border border-gray-700 group">
+                <div class="relative">
+                    <img src="https/via.placeholder.com/400x600/1E293B/FFFFFF?text=SUPERMAN" alt="Superman" class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                </div>
+                <div class="p-5 text-center -mt-16 relative z-10">
+                    <h3 class="font-teko text-4xl font-bold uppercase">Superman</h3>
+                    <p class="text-gray-400 text-sm uppercase font-semibold tracking-widest">DSL</p>
+                    <div class="mt-4 text-left text-sm space-y-1">
+                        <p class="font-semibold"><span class="text-cyan-400">PICK:</span> 53</p>
+                        <p class="font-semibold"><span class="text-amber-400">WINRATE:</span> 61%</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-card bg-gray-800/50 backdrop-blur-sm rounded-lg overflow-hidden border border-gray-700 group" style="transition-delay: 100ms;">
+                <div class="relative">
+                    <img src="https/via.placeholder.com/400x600/1E293B/FFFFFF?text=TACHI" alt="Tachi" class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105">
+                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                </div>
+                <div class="p-5 text-center -mt-16 relative z-10">
+                    <h3 class="font-teko text-4xl font-bold uppercase">Tachi</h3>
+                    <p class="text-gray-400 text-sm uppercase font-semibold tracking-widest">Support</p>
+                     <div class="mt-4 text-left text-sm space-y-1">
+                        <p class="font-semibold"><span class="text-cyan-400">PICK:</span> 73</p>
+                        <p class="font-semibold"><span class="text-amber-400">WINRATE:</span> 52%</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-card bg-gray-800/50 backdrop-blur-sm rounded-lg overflow-hidden border border-gray-700 group" style="transition-delay: 200ms;">
+                <div class="relative">
+                    <img src="https/via.placeholder.com/400x600/1E293B/FFFFFF?text=ZATA" alt="Zata" class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105">
+                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                </div>
+                <div class="p-5 text-center -mt-16 relative z-10">
+                    <h3 class="font-teko text-4xl font-bold uppercase">Zata</h3>
+                    <p class="text-gray-400 text-sm uppercase font-semibold tracking-widest">Midlane</p>
+                     <div class="mt-4 text-left text-sm space-y-1">
+                        <p class="font-semibold"><span class="text-cyan-400">PICK:</span> 43</p>
+                        <p class="font-semibold"><span class="text-amber-400">WINRATE:</span> 63%</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-card bg-gray-800/50 backdrop-blur-sm rounded-lg overflow-hidden border border-gray-700 group" style="transition-delay: 300ms;">
+                <div class="relative">
+                    <img src="https/via.placeholder.com/400x600/1E293B/FFFFFF?text=TULEN" alt="Tulen" class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105">
+                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                </div>
+                <div class="p-5 text-center -mt-16 relative z-10">
+                    <h3 class="font-teko text-4xl font-bold uppercase">Tulen</h3>
+                    <p class="text-gray-400 text-sm uppercase font-semibold tracking-widest">Jungle</p>
+                     <div class="mt-4 text-left text-sm space-y-1">
+                        <p class="font-semibold"><span class="text-cyan-400">PICK:</span> 66</p>
+                        <p class="font-semibold"><span class="text-amber-400">WINRATE:</span> 56%</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-card bg-gray-800/50 backdrop-blur-sm rounded-lg overflow-hidden border border-gray-700 group" style="transition-delay: 400ms;">
+                <div class="relative">
+                    <img src="https/via.placeholder.com/400x600/1E293B/FFFFFF?text=CAPHENY" alt="Capheny" class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105">
+                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                </div>
+                <div class="p-5 text-center -mt-16 relative z-10">
+                    <h3 class="font-teko text-4xl font-bold uppercase">Capheny</h3>
+                    <p class="text-gray-400 text-sm uppercase font-semibold tracking-widest">ADL</p>
+                     <div class="mt-4 text-left text-sm space-y-1">
+                        <p class="font-semibold"><span class="text-cyan-400">PICK:</span> 62</p>
+                        <p class="font-semibold"><span class="text-amber-400">WINRATE:</span> 60%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const cards = document.querySelectorAll('.hero-card');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.1 // Muncul saat 10% kartu terlihat
+            });
+
+            cards.forEach(card => {
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>

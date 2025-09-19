@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enblox - Work Smarter, Not Harder</title>
+    <link rel="stylesheet" href="src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+      
+    <style>
+        /* Menambahkan sedikit style untuk gradasi background agar lebih halus */
+        .gradient-blur {
+            filter: blur(80px);
+        }
+    </style>
+</head>
+<body class="bg-[#FDFDFD] font-sans text-gray-900">
+
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8">
+            <nav class="flex justify-between items-center h-20">
+                <a href="#" class="text-2xl font-bold">Enblox</a>
+
+              <div class="wrapper relative overflow-hidden">
+  <ul class="tes md:flex items-center space-x-8 relative ">
+    <li class="link"><a href="#" class=" hover:text-gray-600 transition-colors">Home</a></li>
+    <li class="link"><a href="#" class=" hover:text-gray-600 transition-colors">Services</a></li>
+    <li class="link"><a href="#" class=" hover:text-gray-600 transition-colors">Features</a></li>
+    <li class="link"><a href="#" class=" hover:text-gray-600 transition-colors">Blog</a></li>
+    <li class="link"><a href="#" class=" hover:text-gray-600 transition-colors">Pricing</a></li>
+  </ul>
+</div>
+
+
+
+                <a href="#" class="hidden md:flex items-center space-x-2 border border-gray-300 rounded-full px-5 py-2 hover:bg-gray-100 transition-colors">
+                    <span>Try it for free</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                </a>
+
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" /></svg>
+                </button>
+            </nav>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+            <ul class="flex flex-col items-center space-y-4 py-6">
+                <li class="link"><a href="#" class=" hover:text-gray-600">Home</a></li>
+                <li class="link"><a href="#" class=" hover:text-gray-600">Services</a></li>
+                <li class="link"><a href="#" class=" hover:text-gray-600">Features</a></li>
+                <li class="link"><a href="#" class=" hover:text-gray-600">Blog</a></li>
+                <li class="link"><a href="#" class=" hover:text-gray-600">Pricing</a></li>
+                <li>
+                    <a href="#" class="flex items-center space-x-2 border border-gray-300 rounded-full px-5 py-2 hover:bg-gray-100 mt-4">
+                        <span>Try it for free</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="relative pt-40 pb-20 overflow-hidden">
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/3 w-[800px] h-[800px]">
+                <div class="absolute w-full h-full bg-orange-300 opacity-30 rounded-full gradient-blur"></div>
+                <div class="absolute w-[600px] h-[600px] bg-purple-300 opacity-20 rounded-full top-1/4 left-1/4 gradient-blur"></div>
+            </div>
+            
+            <div class="max-w-7xl mx-auto px-6 sm:px-8 text-center relative z-10">
+                <p class="text-1 text-lg text-gray-700">Your Day, In Perfect Rhythm.</p>
+               <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold my-4 leading-tight">
+                  <span class="text-2 inline-block">Work Smarter,</span><br>
+                  <span class="text-3 inline-block">Not Harder</span>
+                </h1>
+
+                <p class="text-4 max-w-2xl mx-auto text-gray-600 text-lg">
+                    Take control of your time with our all-in-one productivity app. Organize tasks, track progress, and focus on what matters—without the overwhelm.
+                </p>
+                <a href="#" class="inline-flex items-center space-x-2 border border-gray-300 rounded-full px-6 py-3 hover:bg-gray-100 transition-colors mt-8 font-medium overflow-hidden">
+                    <span class="text-5">Try it for free</span>
+                    <svg  xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                </a>
+            </div>
+
+           <div class="relative z-10 mt-12 flex justify-center 
+            [-webkit-mask-image:linear-gradient(to_bottom,black_80%,transparent_100%)]
+            [mask-image:linear-gradient(to_bottom,black_80%,transparent_100%)]">
+                <img src="src/assets/phone-1.png" alt="App screenshot on a phone" class="w-full max-w-sm md:max-w-md">
+            </div>
+        </section>
+
+        <section id="features-1" class="py-20 lg:py-32">
+            <div class="max-w-7xl mx-auto px-6 sm:px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">
+                        Designed to Help You Do More With Less Stress
+                    </h2>
+                </div>
+                <div>
+                    <p class="text-lg text-gray-600">
+                        Our productivity app is built for modern professionals who want to stay organized, focused, and in control.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="features-2" class="pb-20 lg:pb-32">
+            <div class="max-w-7xl mx-auto px-6 sm:px-8 grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="space-y-3">
+                    <h3 class="text-xl font-bold">Smart Task Management</h3>
+                    <p class="text-gray-600">Easily create and prioritize tasks with a drag-and-drop interface that adapts to your workflow.</p>
+                </div>
+                <div class="space-y-3">
+                    <h3 class="text-xl font-bold">Integrated Calendar & Deadlines</h3>
+                    <p class="text-gray-600">See all of your commitments with a smart calendar that syncs across all your devices and reminds you before deadlines hit.</p>
+                </div>
+                <div class="space-y-3">
+                    <h3 class="text-xl font-bold">Focus Mode</h3>
+                    <p class="text-gray-600">Eliminate distractions with a minimalist interface and time-blocking tools that help you get into deep work state.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-6 sm:px-8">
+             <div class="max-w-7xl mx-auto rounded-3xl overflow-hidden">
+                <img src="src/assets/woman-fix.png" alt="Person listening to music with headphones" class="w-full h-auto">
+             </div>
+        </section>
+    </main>
+    
+    <footer class="py-20 mt-20 text-center text-gray-500">
+        <p>&copy; 2025 Enblox. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+ 
+
+    <script type="module" src="src/script.js"></script>
+</body>
+</html>
